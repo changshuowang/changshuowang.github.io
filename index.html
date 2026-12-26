@@ -2,6 +2,17 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<script>
+(() => {
+  if (!location.search) return;
+  const parts = location.search.slice(1).split('&');
+  const kept = parts.filter(part => !/^utm_source=chatgpt(?:\.|%2e)com$/i.test(part));
+  if (kept.length === parts.length) return;
+  const url = new URL(location.href);
+  url.search = kept.join('&');
+  history.replaceState(history.state, '', url.href);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changshuo Wang · 3D Intelligence for the Physical World</title>
 <meta name="description" content="Changshuo Wang, Marie Skłodowska-Curie Postdoctoral Fellow at UCL. 3D Intelligence for the Physical World.">
