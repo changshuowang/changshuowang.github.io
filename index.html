@@ -1668,14 +1668,14 @@ h1,h2,h3,.yr-sep,.ct-card b,.quote-box blockquote {font-variant-numeric:lining-n
 
       <div class="stats-row">
         <div class="stat-card"><b class="num" data-gs="publications">55</b><span>Google Scholar publications</span></div>
-        <div class="stat-card"><b class="num" data-gs="citations">2,097</b><span>citations</span></div>
-        <div class="stat-card"><b class="num" data-gs="hindex">24</b><span>h-index</span></div>
+        <div class="stat-card"><b class="num" data-gs="citations">2,142</b><span>citations</span></div>
+        <div class="stat-card"><b class="num" data-gs="hindex">25</b><span>h-index</span></div>
         <div class="stat-card"><b class="num">7</b><span>ESI Highly Cited Papers</span></div>
       </div>
       <div class="scholar-tools">
         <div class="scholar-info">
           <a href="https://scholar.google.com/citations?user=dsV9sgwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <svg viewBox="0 0 20 20" width="14" height="14" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><path d="M4 16 16 4m-9 0h9v9"/></svg></a>
-          <span id="gsNote">Citations and h-index as of 10 December 2026</span>
+          <span id="gsNote">Citations and h-index as of 26 December 2026</span>
         </div>
         <button id="gsRefresh" type="button"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg><span>Refresh citations</span></button>
       </div>
@@ -3301,7 +3301,7 @@ function showStats(d,save=false){
   if(save)try{localStorage.setItem(key,JSON.stringify(d))}catch{}
   return true;
 }
-showStats({citations:2097,hindex:24,publications:55,updated:'2026-12-10'});
+showStats({citations:2142,hindex:25,publications:55,updated:'2026-12-26'});
 try{showStats(JSON.parse(localStorage.getItem(key)));showStats(JSON.parse(localStorage.getItem(localKey)))}catch{}
 async function readStats(path){
   try{
